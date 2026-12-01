@@ -11,6 +11,7 @@ Na **Sky High Tech**, desenvolvo aplicações web, integrações por API e autom
 
 ## Trabalho em destaque
 
+- **[Pátio Valet](https://github.com/fehhzz/portfolio/blob/main/patio-valet.md):** sistema de estacionamento com mapa de vagas, leitura assistida de placas, fila de retirada e operação com conexão instável. Estudo de caso público; código e sistema de uso restrito.
 - **[Aplicações web e integrações](https://github.com/fehhzz/portfolio/blob/main/engenharia-de-software.md):** APIs, fluxos de agendamento e áreas administrativas com TypeScript, React e PostgreSQL.
 - **[Automação em Python](https://github.com/fehhzz/portfolio/blob/main/lead-hunter.md):** pesquisa, dados e exportação no Lead Hunter Pro. Também publico código e testes no [laboratório de monitoramento](https://github.com/fehhzz/portfolio/tree/main/labs/monitoramento) e na [demo de indicadores](https://github.com/fehhzz/portfolio/tree/main/examples/indicadores).
 - **[Infraestrutura e suporte de TI](https://github.com/fehhzz/portfolio/blob/main/operacao-e-infraestrutura.md):** GLPI, Zabbix, imagem Windows e diagnóstico de pontos distribuídos.
