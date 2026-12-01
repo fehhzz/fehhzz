@@ -1,65 +1,23 @@
-![Felipe Oliveira — Web Development, IT Support and Automation](https://github.com/fehhzz/portfolio/raw/refs/heads/main/portfolio-banner.svg)
+![Felipe Oliveira | Engenharia da Computação, software, automação e infraestrutura](https://raw.githubusercontent.com/fehhzz/portfolio/main/portfolio-banner.svg)
 
 # Felipe Oliveira
 
-### Web Development · IT Support · Automation
+**Engenharia da Computação · Software, automação e infraestrutura de TI**  
+Sorocaba, SP · Brasil
 
-Based in **Sorocaba, Brazil**. I build web interfaces and digital tools and solve technical problems with attention to the user's operational needs.
+Na **Sky High Tech**, desenvolvo aplicações web, integrações por API e automações. Na **Combo Mídia Indoor / Eletromidia**, trabalhei com suporte a usuários, monitoramento, configuração de equipamentos e programação de conteúdo para mídia digital. Sou formado em **Engenharia da Computação** e **Produção Audiovisual**.
 
-My background combines **Computer Engineering**, **Audiovisual Production** and hands-on IT support. Through **Sky High Tech**, I work on websites, automation and AI-assisted development. At **Eletromídia**, I handled user support, technical diagnostics, networks, monitoring and incident resolution with autonomy.
+**[Explorar meu portfólio](https://github.com/fehhzz/portfolio)** · [Baixar o PDF](https://github.com/fehhzz/portfolio/blob/main/Portfolio_TI_Felipe_Oliveira.pdf) · [English overview](https://github.com/fehhzz/portfolio/blob/main/README.en.md) · [LinkedIn](https://www.linkedin.com/in/fehzoliver/)
 
-**[Explore my project portfolio](https://github.com/fehhzz/portfolio)** · [LinkedIn](https://www.linkedin.com/in/fehzoliver/) · [Português](#em-português)
+## Trabalho em destaque
 
-## Technical focus
+- **[Aplicações web e integrações](https://github.com/fehhzz/portfolio/blob/main/engenharia-de-software.md):** APIs, fluxos de agendamento e áreas administrativas com TypeScript, React e PostgreSQL.
+- **[Automação em Python](https://github.com/fehhzz/portfolio/blob/main/lead-hunter.md):** pesquisa, dados e exportação no Lead Hunter Pro. Também publico código e testes no [laboratório de monitoramento](https://github.com/fehhzz/portfolio/tree/main/labs/monitoramento) e na [demo de indicadores](https://github.com/fehhzz/portfolio/tree/main/examples/indicadores).
+- **[Infraestrutura e suporte de TI](https://github.com/fehhzz/portfolio/blob/main/operacao-e-infraestrutura.md):** GLPI, Zabbix, imagem Windows e diagnóstico de pontos distribuídos.
+- **[Programação de mídia digital e trabalho em campo](https://github.com/fehhzz/portfolio/blob/main/midia-digital-ti.md):** Scala e Python, integração com equipamentos e galeria da Planeta, Megatempo e Unimed. Veja os [casos e locais atendidos](https://github.com/fehhzz/portfolio/blob/main/atuacao-tecnica.md).
 
-| Area | Tools and experience |
-| --- | --- |
-| Web development | React, Next.js, TypeScript, JavaScript, responsive interfaces |
-| Data and integrations | PostgreSQL, Prisma, Supabase, REST API integrations, Git |
-| IT support | Windows and Microsoft environments, hardware, software, networks, troubleshooting |
-| Operations | GLPI, Zabbix, ticket handling, monitoring and technical documentation |
-| Creative technology | Motion design, video editing, audiovisual production and Remotion-based projects |
-| Automation and AI | Python workflows, AI-assisted development, personalized agents and structured knowledge |
+Tenho interesse em oportunidades de **desenvolvimento, automação, suporte a sistemas e infraestrutura de TI**.
 
-## Selected work
+## In English
 
-| Project | Focus |
-| --- | --- |
-| Sky High Tech website | Lead API, authentication and administration |
-| Kathellyn Cruz Studio | Booking, manual approval and scheduling rules |
-| Gabrielle Castilho Studio | Studio website and Supabase-backed appointment requests |
-| RW Wear | Product catalog, filters and contact-based purchase flow |
-| Ludmila Tavares Lash Studio | Responsive editorial interface and galleries |
-| Lead Hunter Pro | Local research, CRM workflows and export |
-| SKY-OS | Portable knowledge, agent context and documented governance |
-
-**[Read the technical case studies →](https://github.com/fehhzz/portfolio)**
-
-Some source repositories contain client or internal material and remain private. The public portfolio explains their architecture and current stage without exposing operational data.
-
-Additional work includes a **Remotion-based editing tool under development** and a **Valet OS prototype** for vehicle mapping and status tracking.
-
-## How I work
-
-- Understand the problem and its operational context.
-- Build clear interfaces and practical solutions.
-- Investigate incidents, validate fixes and document the outcome.
-- Use AI as development support and review generated changes.
-
-## Education and languages
-
-**Computer Engineering · Audiovisual Production**
-
-Portuguese: native · English: intermediate, strongest in technical reading and written communication.
-
-## Opportunities
-
-Interested in **web development, IT support, application support and automation**, especially remote opportunities. [Contact me on LinkedIn](https://www.linkedin.com/in/fehzoliver/).
-
-## Em português
-
-Sou **Felipe Oliveira**, desenvolvedor web e profissional de suporte de TI em Sorocaba/SP, com formação em Engenharia da Computação e Produção Audiovisual.
-
-Minha experiência na Eletromídia reúne atendimento a usuários, diagnóstico de falhas, hardware, software, redes, monitoramento e resolução de chamados com autonomia. Pela Sky High Tech, desenvolvo projetos independentes de sites, integrações e automação, com apoio de ferramentas de IA e revisão das implementações.
-
-Busco oportunidades remotas em desenvolvimento web, suporte técnico e automação. Meu inglês é intermediário, com maior facilidade em leitura técnica e comunicação escrita. Os [estudos de projetos](https://github.com/fehhzz/portfolio) apresentam meu trabalho e diferenciam as funcionalidades implementadas do que ainda está em desenvolvimento.
+Computer Engineering graduate based in Sorocaba, Brazil. I build web applications and automation tools, and I have hands-on experience in IT support, monitoring and digital signage. [Browse my projects in English](https://github.com/fehhzz/portfolio/blob/main/README.en.md).
